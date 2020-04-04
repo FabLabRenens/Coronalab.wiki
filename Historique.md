@@ -13,7 +13,7 @@ Les lunettes ont été modélisées sur la base du modèle original: [frame_scan
 
 * Les prototypes avec monture imprimée en PETG et visière en PET 0.180 mm (feuilles Folex Folanorm découpées au laser) sont validés, nous attendons de recevoir des échantillons en Folanorm 0.130 qui devrait s'approcher encore davantage de la souplesse attendue, même si les 0.180 sont déjà plus qu'acceptables.
 * Quelle que soit la matière retenue pour les visières, ainsi que le procédé de fabrication, il faut **à tout prix que les bords ne soient pas coupants**
-* D'après les responsables du CHUV, la (non)conformité CE n'est pas un critère d'exclusion étant donné la situation extraordinaire actuelle, dans la mesure où la filière de production est connue et maîtrisée.
+* D'après les responsables du CHUV, l'absence d'un label CE n'est pas un critère d'exclusion étant donné la situation extraordinaire actuelle, dans la mesure où la filière de production serait connue et maîtrisée.
 
 ### Point du 01/04/2020 (matbgn)
 
