@@ -1,3 +1,5 @@
+**ATTENTION: il existe une nouvelle version des montures, mais les fichiers ci-dessous n'ont pas encore été mis à jour. Vous pouvez utiliser ces profils/3mf comme point de départ et ensuite remplacer les objets sur le plateau avec glasses_frame_v2.stl**
+Cette liste sera mise à jour au plus vite.
 
 | Filament  | Imprimante | Buse  | Remarques  | Fichier |
 | ------------- | ------------- | ------------- | ------------- | ------------- | 
